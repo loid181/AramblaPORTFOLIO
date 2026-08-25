@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lloyd Christian Arambala | Immersive Portfolio Deck</title>
+    <link rel="stylesheet" href="../css/intro.css">
+</head>
+<body>
+
+    <div class="ambient-glow glow-one"></div>
+    <div class="ambient-glow glow-two"></div>
+    <div id="interactive-spotlight"></div>
+
+    <div class="master-stage">
+        
+        <header class="stage-header">
+            <div class="brand-identity">
+                <span class="live-dot"></span>
+                <span>LLOYD CHRISTIAN ARAMBALA // PORTFOLIO_SYS</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#" onclick="jumpToPanel(0); return false;">01 INTRO</a>
+                <a href="#" onclick="jumpToPanel(1); return false;">02 ABOUT</a>
+                <a href="#" onclick="jumpToPanel(2); return false;">03 HOBBIES</a>
+                <a href="#" onclick="jumpToPanel(3); return false;">04 PROJECTS</a>
+                <a href="#" onclick="jumpToPanel(4); return false;">05 CONTACT</a>
+            </nav>
+            <div class="deck-indicator">
+                SECTION <span id="current-slide-num">01</span> / 05
+            </div>
+        </header>
+
+        <div class="deck-viewport">
+
+            <section class="showcase-panel active" data-index="0">
+                <div class="panel-content wide-split">
+                    <div class="intro-left-pane">
+                        <div class="status-chip">SYSTEM ONLINE // FULL-STACK ARCHITECTURE</div>
+                        <h1>Lloyd Christian <span class="gradient-text">Arambala</span></h1>
+                        <p class="panel-subtitle">BSIT Student.</p>
+                        <div class="tech-tag-row">
+                            <span>Java NetBeans</span>
+                            <span>Python </span>
+                            <span>HTML / CSS</span>
+                            <span>UI/UX Systems</span>
+                        </div>
+                    </div>
+                    <div class="intro-right-pane">
+                        <div class="avatar-frame-large">
+                            <div class="spin-ring"></div>
+                            <img src="../images/me.jpg" alt="Lloyd Christian Arambala" class="profile-img-large">
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-footer-action">
+                    <button class="mega-next-btn" onclick="nextShowcasePanel()">EXPLORE NEXT SECTION &rarr;</button>
+                </div>
+            </section>
+
+            <section class="showcase-panel next" data-index="1">
+                <div class="panel-content">
+                    <div class="panel-title-group">
+                        <span class="index-badge">02</span>
+                        <h2>Background & Technical Range</h2>
+                    </div>
+                    <p class="panel-lead">Focused on writing disciplined, high-performance code with a structured mindset and continuous technical expansion.</p>
+                    <div class="metrics-wide-grid">
+                        <div class="stat-box">
+                            <span class="stat-val">3 YRS</span>
+                            <span class="stat-lbl">C Language Foundations</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-val">2 YRS</span>
+                            <span class="stat-lbl">Java & GUI Architecture</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-val">2 YRS</span>
+                            <span class="stat-lbl">Web Layout Design</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-val">1 YR</span>
+                            <span class="stat-lbl">Python Logic Scripting</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-footer-action">
+                    <button class="mega-next-btn" onclick="nextShowcasePanel()">EXPLORE NEXT SECTION &rarr;</button>
+                </div>
+            </section>
+
+            <section class="showcase-panel later" data-index="2">
+                <div class="panel-content">
+                    <div class="panel-title-group">
+                        <span class="index-badge">03</span>
+                        <h2>Core Passions & Disciplines</h2>
+                    </div>
+                    <div class="hobbies-wide-grid">
+                        <div class="hobby-card-large">
+                            <img src="../images/gaming.jpg" alt="Gaming">
+                            <div class="hobby-overlay-txt">
+                                <h3>Tactical Gaming</h3>
+                                <p>Deep narrative focus and strategic problem solving.</p>
+                            </div>
+                        </div>
+                        <div class="hobby-card-large">
+                            <img src="../images/workout.jpg" alt="Workout">
+                            <div class="hobby-overlay-txt">
+                                <h3>Physical Conditioning</h3>
+                                <p>Calisthenics and structured muscle growth discipline.</p>
+                            </div>
+                        </div>
+                        <div class="hobby-card-large">
+                            <img src="../images/music.jpg" alt="Music">
+                            <div class="hobby-overlay-txt">
+                                <h3>Acoustics & Sound</h3>
+                                <p>Ambient soundscapes and creative production.</p>
+                            </div>
+                        </div>
+                        <div class="hobby-card-large">
+                            <img src="../images/writing.jpg" alt="Writing">
+                            <div class="hobby-overlay-txt">
+                                <h3>System Structuring</h3>
+                                <p>Writing lore blueprints and logical data models.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-footer-action">
+                    <button class="mega-next-btn" onclick="nextShowcasePanel()">EXPLORE NEXT SECTION &rarr;</button>
+                </div>
+            </section>
+
+            <section class="showcase-panel later" data-index="3">
+                <div class="panel-content">
+                    <div class="panel-title-group">
+                        <span class="index-badge">04</span>
+                        <h2>Featured Deployments</h2>
+                    </div>
+                    <div class="projects-wide-grid">
+                        <a href="#modal-fitgym" class="project-card-large">
+                            <div class="proj-img-wrap">
+                                <img src="../images/JAVAPROJECT.png" alt="LLOYDS FITGYM">
+                                <span class="inspect-pill">INSPECT PREVIEW</span>
+                            </div>
+                            <div class="proj-desc">
+                                <h3>LLOYDS FITGYM</h3>
+                                <p>Comprehensive Java NetBeans membership management database system.</p>
+                                <span class="pill-tag">Java / SQL</span>
+                            </div>
+                        </a>
+
+                        <a href="#modal-website" class="project-card-large">
+                            <div class="proj-img-wrap">
+                                <img src="../images/WEBSITEPROJECT.png" alt="Website Project">
+                                <span class="inspect-pill">INSPECT PREVIEW</span>
+                            </div>
+                            <div class="proj-desc">
+                                <h3>Website Architecture</h3>
+                                <p>Futuristic responsive user interfaces built with advanced styling frameworks.</p>
+                                <span class="pill-tag">HTML / CSS</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="panel-footer-action">
+                    <button class="mega-next-btn" onclick="nextShowcasePanel()">EXPLORE NEXT SECTION &rarr;</button>
+                </div>
+            </section>
+
+            <section class="showcase-panel later" data-index="4">
+                <div class="panel-content">
+                    <div class="panel-title-group">
+                        <span class="index-badge">05</span>
+                        <h2>Transmission Channels</h2>
+                    </div>
+                    <div class="contact-wide-grid">
+                        <div class="contact-box-large static-node">
+                            <img src="../images/fb.png" alt="Facebook">
+                            <div>
+                                <span class="box-subtitle">Identity Node</span>
+                                <h4>Lloyd Christian Arambala</h4>
+                            </div>
+                        </div>
+                        <a href="https://github.com/loid181/AramblaPORTFOLIO.git" target="_blank" class="contact-box-large">
+                            <img src="../images/github.jpg" alt="GitHub">
+                            <div>
+                                <span class="box-subtitle">Repository Stream</span>
+                                <h4>loid181/AramblaPORTFOLIO</h4>
+                            </div>
+                        </a>
+                        <div class="contact-box-large static-node">
+                            <img src="../images/phone.jpg" alt="Phone">
+                            <div>
+                                <span class="box-subtitle">Direct Hotline</span>
+                                <h4>+63 9924413521</h4>
+                            </div>
+                        </div>
+                        <a href="mailto:lloydchris259@gmail.com" class="contact-box-large">
+                            <img src="../images/google logo.png" alt="Email">
+                            <div>
+                                <span class="box-subtitle">Secure Mailbox</span>
+                                <h4>lloydchris259@gmail.com</h4>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="panel-footer-action">
+                    <button class="mega-next-btn" onclick="nextShowcasePanel()">RESTART STACK &orarr;</button>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <div id="modal-fitgym" class="modal-overlay">
+        <div class="modal-box-wide">
+            <a href="#" class="modal-exit-btn">&times;</a>
+            <img src="../images/JAVAPROJECT.png" alt="LLOYDS FITGYM Showcase">
+            <h3>LLOYDS FITGYM - Full Architectural Preview</h3>
+        </div>
+    </div>
+
+    <div id="modal-website" class="modal-overlay">
+        <div class="modal-box-wide">
+            <a href="#" class="modal-exit-btn">&times;</a>
+            <img src="../images/WEBSITEPROJECT.png" alt="Website Showcase">
+            <h3>Website Project - Full Architectural Preview</h3>
+        </div>
+    </div>
+
+    <script>
+        let panelIndex = 0;
+        const totalPanels = 5;
+        const panels = document.querySelectorAll('.showcase-panel');
+        const slideNumDisplay = document.getElementById('current-slide-num');
+        let isMoving = false;
+
+        function renderStack() {
+            panels.forEach((panel) => {
+                const idx = parseInt(panel.getAttribute('data-index'));
+                let offset = (idx - panelIndex + totalPanels) % totalPanels;
+
+                panel.classList.remove('active', 'upcoming', 'hidden-stack', 'leaving');
+
+                if (offset === 0) {
+                    panel.classList.add('active');
+                } else if (offset === 1) {
+                    panel.classList.add('upcoming');
+                } else {
+                    panel.classList.add('hidden-stack');
+                }
+            });
+            slideNumDisplay.textContent = String(panelIndex + 1).padStart(2, '0');
+        }
+
+        function nextShowcasePanel() {
+            if (isMoving) return;
+            isMoving = true;
+
+            const activePanel = document.querySelector(`.showcase-panel[data-index="${panelIndex}"]`);
+            if (activePanel) {
+                activePanel.classList.add('leaving');
+            }
+
+            setTimeout(() => {
+                panelIndex = (panelIndex + 1) % totalPanels;
+                renderStack();
+                isMoving = false;
+            }, 500);
+        }
+
+        function jumpToPanel(targetIndex) {
+            if (isMoving || targetIndex === panelIndex) return;
+            isMoving = true;
+
+            const activePanel = document.querySelector(`.showcase-panel[data-index="${panelIndex}"]`);
+            if (activePanel) {
+                activePanel.classList.add('leaving');
+            }
+
+            setTimeout(() => {
+                panelIndex = targetIndex;
+                renderStack();
+                isMoving = false;
+            }, 500);
+        }
+
+        window.addEventListener('wheel', (e) => {
+            if (window.location.hash) return;
+            if (e.deltaY > 0) {
+                nextShowcasePanel();
+            }
+        }, { passive: true });
+
+        window.addEventListener('keydown', (e) => {
+            if (window.location.hash) return;
+            if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'ArrowRight' || e.key === ' ') {
+                e.preventDefault();
+                nextShowcasePanel();
+            }
+        });
+
+        const spotlight = document.getElementById('interactive-spotlight');
+        window.addEventListener('mousemove', (e) => {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        });
+
+        renderStack();
+    </script>
+</body>
+</html>
